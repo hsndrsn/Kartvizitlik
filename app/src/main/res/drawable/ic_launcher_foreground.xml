@@ -1,0 +1,104 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Circle Frame (Outer) -->
+    <path
+        android:strokeColor="#8FB3A7"
+        android:strokeWidth="5"
+        android:pathData="M 54,14 A 40,40 0 1,1 53.9,14" />
+    
+    <!-- Circle Frame (Inner bevel) -->
+    <path
+        android:strokeColor="#B5D1C7"
+        android:strokeWidth="1.5"
+        android:pathData="M 54,20 A 34,34 0 1,1 53.9,20" />
+
+    <!-- Teal Card 1 (Back) -->
+    <path
+        android:fillColor="#1E5C59"
+        android:pathData="M 60,30 L 86,34 L 80,62 L 54,58 Z" />
+
+    <!-- Teal Card 2 (Middle) -->
+    <path
+        android:fillColor="#2A7C78"
+        android:pathData="M 52,36 L 82,40 L 76,70 L 46,66 Z" />
+        
+    <!-- Details on Teal Card 2 -->
+    <path
+        android:strokeColor="#6DBAB6"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M 68,52 L 74,53 M 66,56 L 72,57" />
+
+    <!-- Black Card (Front) -->
+    <path
+        android:fillColor="#323639"
+        android:pathData="M 34,36 L 78,22 L 88,52 L 44,66 Z" />
+        
+    <!-- Text lines on Black Card -->
+    <path
+        android:strokeColor="#A0AAB2"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M 44,40 L 68,32" />
+    <path
+        android:strokeColor="#D3D9DE"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 42,46 L 72,36" />
+        
+    <!-- Mock Info lines -->
+    <path
+        android:strokeColor="#80888E"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M 50,54 L 64,49 M 52,57 L 62,53 M 54,60 L 60,58" />
+
+    <!-- Hand base (Wrist / Palm) -->
+    <path
+        android:fillColor="#F4E2CD"
+        android:strokeColor="#173E3B"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M 28,92 L 36,66 C 37,60 42,56 46,58 C 48,59 48,64 46,68 L 40,82 C 42,84 46,84 48,82 L 52,92 Z" />
+
+    <!-- Fingers Behind -->
+    <path
+        android:fillColor="#F4E2CD"
+        android:strokeColor="#173E3B"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M 54,72 C 60,70 64,72 62,78 C 61,80 57,80 55,78 Z" />
+    <path
+        android:fillColor="#F4E2CD"
+        android:strokeColor="#173E3B"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M 62,68 C 66,66 70,68 68,74 C 66,76 63,76 61,74 Z" />
+
+    <!-- Thumb -->
+    <path
+        android:fillColor="#F4E2CD"
+        android:strokeColor="#173E3B"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M 40,74 C 48,64 56,54 62,48 C 66,44 70,48 66,54 C 60,62 52,70 46,78" />
+        
+    <!-- Thumb Nail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#173E3B"
+        android:strokeWidth="1"
+        android:pathData="M 61,49 C 64,47 66,49 65,51 C 63,53 60,51 61,49 Z" />
+        
+    <!-- Thumb joint line -->
+    <path
+        android:strokeColor="#173E3B"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M 54,58 L 57,60" />
+
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Kartvizitlik",
+  "description": "Tanıştığım kişilerden aldığım kartvizitlerin fotoğrafını çekip, karttaki bilgileri Gemini API ile otomatik olarak metne dönüştüren, aranabilir ve buluta senkronize olan bir kartvizit rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

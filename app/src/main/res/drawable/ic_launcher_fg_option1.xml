@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Abstract Card 1 (Even Larger and Softer) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,26 L90,26 A14,14 0 0 1 104,40 L104,68 A14,14 0 0 1 90,82 L18,82 A14,14 0 0 1 4,68 L4,40 A14,14 0 0 1 18,26 Z" />
+    
+    <!-- Profile placeholder -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M24,48 A10,10 0 1 1 44,48 A10,10 0 1 1 24,48 Z" />
+        
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M18,72 Q34,56 50,72 L18,72 Z" />
+        
+    <!-- Text lines -->
+    <path
+        android:fillColor="#4ECDC4"
+        android:pathData="M58,46 L88,46"
+        android:strokeWidth="6"
+        android:strokeColor="#4ECDC4"
+        android:strokeLineCap="round"/>
+        
+    <path
+        android:fillColor="#4ECDC4"
+        android:pathData="M58,60 L78,60"
+        android:strokeWidth="6"
+        android:strokeColor="#4ECDC4"
+        android:strokeLineCap="round"/>
+        
+</vector>
